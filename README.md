@@ -114,6 +114,7 @@
 | [0445-add-two-numbers-ii](https://github.com/Harshbansal906/leetcode/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Harshbansal906/leetcode/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harshbansal906/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2119-a-number-after-a-double-reversal](https://github.com/Harshbansal906/leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
