@@ -81,6 +81,7 @@
 | [0645-set-mismatch](https://github.com/Harshbansal906/leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harshbansal906/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshbansal906/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshbansal906/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,6 +123,7 @@
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Harshbansal906/leetcode/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harshbansal906/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2119-a-number-after-a-double-reversal](https://github.com/Harshbansal906/leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshbansal906/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -197,6 +199,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Harshbansal906/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshbansal906/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Harshbansal906/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshbansal906/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -226,6 +229,7 @@
 | [0045-jump-game-ii](https://github.com/Harshbansal906/leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0179-largest-number](https://github.com/Harshbansal906/leetcode/tree/main/0179-largest-number/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshbansal906/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshbansal906/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
