@@ -113,6 +113,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Harshbansal906/leetcode/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Harshbansal906/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshbansal906/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Harshbansal906/leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Binary Tree
@@ -193,6 +194,7 @@
 | [0018-4sum](https://github.com/Harshbansal906/leetcode/tree/main/0018-4sum/) | Medium |
 | [0045-jump-game-ii](https://github.com/Harshbansal906/leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/Harshbansal906/leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Harshbansal906/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0179-largest-number](https://github.com/Harshbansal906/leetcode/tree/main/0179-largest-number/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshbansal906/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Harshbansal906/leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
