@@ -115,6 +115,7 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Harshbansal906/leetcode/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Harshbansal906/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshbansal906/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0410-split-array-largest-sum](https://github.com/Harshbansal906/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/Harshbansal906/leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -182,6 +183,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Harshbansal906/leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0045-jump-game-ii](https://github.com/Harshbansal906/leetcode/tree/main/0045-jump-game-ii/) | Medium |
+| [0410-split-array-largest-sum](https://github.com/Harshbansal906/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Harshbansal906/leetcode/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harshbansal906/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 ## Manacher
@@ -198,6 +200,7 @@
 | [0179-largest-number](https://github.com/Harshbansal906/leetcode/tree/main/0179-largest-number/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshbansal906/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Harshbansal906/leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0410-split-array-largest-sum](https://github.com/Harshbansal906/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshbansal906/leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Harshbansal906/leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Harshbansal906/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -223,6 +226,7 @@
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Harshbansal906/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Harshbansal906/leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0410-split-array-largest-sum](https://github.com/Harshbansal906/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/Harshbansal906/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/Harshbansal906/leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Harshbansal906/leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -246,6 +250,7 @@
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/Harshbansal906/leetcode/tree/main/0045-jump-game-ii/) | Medium |
 | [0179-largest-number](https://github.com/Harshbansal906/leetcode/tree/main/0179-largest-number/) | Medium |
+| [0410-split-array-largest-sum](https://github.com/Harshbansal906/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshbansal906/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Harshbansal906/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Queue
