@@ -59,6 +59,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Harshbansal906/leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Harshbansal906/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Harshbansal906/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0205-isomorphic-strings](https://github.com/Harshbansal906/leetcode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/Harshbansal906/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/Harshbansal906/leetcode/tree/main/0290-word-pattern/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Harshbansal906/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -152,6 +153,7 @@
 | [0012-integer-to-roman](https://github.com/Harshbansal906/leetcode/tree/main/0012-integer-to-roman/) | Medium |
 | [0067-add-binary](https://github.com/Harshbansal906/leetcode/tree/main/0067-add-binary/) | Easy |
 | [0179-largest-number](https://github.com/Harshbansal906/leetcode/tree/main/0179-largest-number/) | Medium |
+| [0205-isomorphic-strings](https://github.com/Harshbansal906/leetcode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/Harshbansal906/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/Harshbansal906/leetcode/tree/main/0290-word-pattern/) | Easy |
 | [0344-reverse-string](https://github.com/Harshbansal906/leetcode/tree/main/0344-reverse-string/) | Easy |
