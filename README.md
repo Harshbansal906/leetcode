@@ -129,6 +129,7 @@
 | [0002-add-two-numbers](https://github.com/Harshbansal906/leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/Harshbansal906/leetcode/tree/main/0007-reverse-integer/) | Medium |
 | [0012-integer-to-roman](https://github.com/Harshbansal906/leetcode/tree/main/0012-integer-to-roman/) | Medium |
+| [0043-multiply-strings](https://github.com/Harshbansal906/leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [0067-add-binary](https://github.com/Harshbansal906/leetcode/tree/main/0067-add-binary/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/Harshbansal906/leetcode/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Harshbansal906/leetcode/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
@@ -138,6 +139,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0043-multiply-strings](https://github.com/Harshbansal906/leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [0067-add-binary](https://github.com/Harshbansal906/leetcode/tree/main/0067-add-binary/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Harshbansal906/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Harshbansal906/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
@@ -152,6 +154,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Harshbansal906/leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/Harshbansal906/leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0012-integer-to-roman](https://github.com/Harshbansal906/leetcode/tree/main/0012-integer-to-roman/) | Medium |
+| [0043-multiply-strings](https://github.com/Harshbansal906/leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [0067-add-binary](https://github.com/Harshbansal906/leetcode/tree/main/0067-add-binary/) | Easy |
 | [0125-valid-palindrome](https://github.com/Harshbansal906/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0179-largest-number](https://github.com/Harshbansal906/leetcode/tree/main/0179-largest-number/) | Medium |
