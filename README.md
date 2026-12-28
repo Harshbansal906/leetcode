@@ -52,6 +52,7 @@
 | [0344-reverse-string](https://github.com/Harshbansal906/leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0392-is-subsequence](https://github.com/Harshbansal906/leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Harshbansal906/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/Harshbansal906/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Harshbansal906/leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -173,6 +174,7 @@
 | [0521-longest-uncommon-subsequence-i](https://github.com/Harshbansal906/leetcode/tree/main/0521-longest-uncommon-subsequence-i/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Harshbansal906/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Harshbansal906/leetcode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
+| [1768-merge-strings-alternately](https://github.com/Harshbansal906/leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Harshbansal906/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Harshbansal906/leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Harshbansal906/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
