@@ -74,6 +74,7 @@
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Harshbansal906/leetcode/tree/main/1171-remove-zero-sum-consecutive-nodes-from-linked-list/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Harshbansal906/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Harshbansal906/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Harshbansal906/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Harshbansal906/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -239,6 +240,7 @@
 | [1732-find-the-highest-altitude](https://github.com/Harshbansal906/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Harshbansal906/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Harshbansal906/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Harshbansal906/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Harshbansal906/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Harshbansal906/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Harshbansal906/leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
